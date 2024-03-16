@@ -1,1 +1,1 @@
-Alicia protocol homepage. 
+Effort to reverse engineer the protocol for Alicia games. This includes Alicia 1.0 and Alicia 2.0.
