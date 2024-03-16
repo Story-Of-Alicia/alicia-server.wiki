@@ -1,7 +1,6 @@
 # Alicia Protocol
 Reverse engineered communication protocol between Alicia Server and Alicia Client. Protocol is based on the TCP/IP protocol. 
 
-### Server types
 | Server | Desc |
 | ------ | ---- |
 | Lobby  | Synchronous |
@@ -10,8 +9,7 @@ Reverse engineered communication protocol between Alicia Server and Alicia Clien
 | Guild Chat | |
 
 # Network Messages
-
-## Network message codec
+## Codec
 The format of the network messages transmitted between the client and the server.
 | Type | Name | Note |
 | ------ | ---- | ---- |
@@ -23,7 +21,7 @@ Message magic is encoded information about the message identifier, message "jumb
 [Example of how to encode and decode message information](https://gist.github.com/rgnter/05acd36492a28ea2bf133f3d85ad16c3)
 
 
-## Serverbound messages
+## Serverbound
 Messages from the client to the server. 
 ### CmdCLLogin
 | Type | Name | Note |
@@ -34,7 +32,7 @@ Messages from the client to the server.
 | uint32_t | Game ID | |
 | string[260] | | |
 
-## Clientbound messages
+## Clientbound
 Messages from the server to the client. 
 ### CmdCLLogin OK
 Clientbound
